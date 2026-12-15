@@ -8,4 +8,4 @@ license = "MIT OR Apache-2.0"
 [dependencies]
 # El mecanismo vive en el kernel (R-0001 Q1). Se consume; no se copia:
 # dos implementaciones de "dónde está el codo" es donde se esconde un signo.
-garust = { path = "../../garust" }
+garust = { git = "https://github.com/westerngazoo/garust", rev = "5aae4a92b207bc2ceee1ae5bcdb8941076f6f224" }
