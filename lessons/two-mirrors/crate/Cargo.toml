@@ -7,5 +7,5 @@ edition = "2021"
 crate-type = ["cdylib", "rlib"]   # cdylib -> .wasm; rlib -> native tests
 
 [dependencies]
-garust = { path = "../../../../garust" }
+garust = { git = "https://github.com/westerngazoo/garust", rev = "5aae4a92b207bc2ceee1ae5bcdb8941076f6f224" }
 lessons-common = { path = "../../../lessons-common" }

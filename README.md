@@ -38,11 +38,11 @@ circle constant throughout.
 
 ## For students: run the tests, then break them
 
-The Rust lessons build against [garust](https://github.com/westerngazoo/garust)
-as a *sibling checkout* — clone both, side by side:
+The Rust lessons build against [garust](https://github.com/westerngazoo/garust),
+which cargo fetches by git at a pinned revision (the one motoreel pins), so one
+clone is enough:
 
 ```sh
-git clone https://github.com/westerngazoo/garust
 git clone https://github.com/westerngazoo/physics-lab
 cd physics-lab
 ```
