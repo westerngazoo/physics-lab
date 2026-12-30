@@ -63,7 +63,7 @@ fn draw(p: &[f64], out: &mut Prims, read: &mut Readouts) {
         out.view(vista);
         out.segment(0.0, 0.0, T_MAX, 0.0, 0);
         out.segment(0.0, -1.1, 0.0, 1.1, 0);
-        out.numero(0.35, 1.02, max, 1, 0);
+        out.numero(0.45, 0.88, max, 1, 0);
         out.label(T_MAX - 0.2, -0.12, 3, 0);
         let f = |s: f64| {
             let (x, v) = estado(x0, v0, a, s);
