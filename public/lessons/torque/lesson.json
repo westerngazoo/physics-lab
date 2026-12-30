@@ -1,0 +1,146 @@
+{
+  "slug": "torque",
+  "title": "El torque es un bivector",
+  "topic": "geometric-algebra",
+  "eyebrow": "Goosethropic Physics · Rotación",
+  "lede": "Una fuerza aplicada a cierta distancia del eje. El torque es el área orientada de r y F: tiene plano, tamaño y sentido de giro.",
+  "labels": [
+    "eje",
+    "r",
+    "F"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -6.2,
+        "x1": 6.2,
+        "y0": -6.2,
+        "y1": 6.2
+      },
+      "viewBox": {
+        "w": 900,
+        "h": 900
+      },
+      "title": "La palanca",
+      "law": "τ = r ∧ F"
+    }
+  ],
+  "params": {
+    "r": {
+      "label": "Distancia al eje |r|",
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1,
+      "unit": "m"
+    },
+    "tr": {
+      "label": "Ángulo del brazo r",
+      "min": -180,
+      "max": 180,
+      "step": 0.1,
+      "value": 0,
+      "digits": 1,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    },
+    "f": {
+      "label": "Fuerza |F|",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "value": 6,
+      "digits": 1,
+      "unit": "N"
+    },
+    "tf": {
+      "label": "Ángulo de F",
+      "min": -180,
+      "max": 180,
+      "step": 0.1,
+      "value": 90,
+      "digits": 1,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Torque τ (coeficiente de e₁₂)",
+      "fmt": "fix2",
+      "unit": "N·m",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "Brazo de palanca",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 2,
+      "label": "Fuerza que hace girar",
+      "fmt": "fix2",
+      "unit": "N"
+    },
+    {
+      "slot": 3,
+      "label": "Fuerza a lo largo de r",
+      "fmt": "fix2",
+      "unit": "N"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "T1",
+      "text": "Perpendicular al brazo, τ = rF, con signo según el sentido.",
+      "test": "t1_perpendicular_da_r_por_f"
+    },
+    {
+      "id": "T2",
+      "text": "Una fuerza a lo largo de r no hace girar.",
+      "test": "t2_una_fuerza_a_lo_largo_del_brazo_no_gira"
+    },
+    {
+      "id": "T3",
+      "text": "Deslizar F sobre su línea de acción no cambia el torque.",
+      "test": "t3_deslizar_la_fuerza_sobre_su_linea_no_cambia_el_torque"
+    }
+  ],
+  "tryThis": [
+    "Gira F sin cambiar su tamaño.",
+    "Haz el mismo torque con la mitad de fuerza."
+  ],
+  "card": "Palancas con álgebra geométrica.",
+  "cardClaim": "Solo la parte de F perpendicular a r hace girar."
+}

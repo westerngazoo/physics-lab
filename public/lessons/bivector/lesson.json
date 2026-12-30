@@ -1,0 +1,155 @@
+{
+  "slug": "bivector",
+  "title": "Dos vectores y su bivector",
+  "topic": "geometric-algebra",
+  "eyebrow": "Goosethropic Physics · Álgebra geométrica · áreas orientadas",
+  "lede": "Dos flechas encierran un paralelogramo. Muévelas y mira dos números a la vez: cuánto apuntan juntas y qué área barren, con su sentido de giro.",
+  "labels": [
+    "a",
+    "b"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -6.2,
+        "x1": 6.2,
+        "y0": -6.2,
+        "y1": 6.2
+      },
+      "viewBox": {
+        "w": 900,
+        "h": 900
+      },
+      "title": "Dos flechas y lo que barren",
+      "law": "ab = a·b + a∧b"
+    }
+  ],
+  "params": {
+    "a": {
+      "label": "Largo de a",
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1
+    },
+    "ta": {
+      "label": "Ángulo de a",
+      "min": -180,
+      "max": 180,
+      "step": 0.1,
+      "value": 0,
+      "digits": 1,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    },
+    "b": {
+      "label": "Largo de b",
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "value": 1.5,
+      "digits": 1
+    },
+    "tb": {
+      "label": "Ángulo de b",
+      "min": -180,
+      "max": 180,
+      "step": 0.1,
+      "value": 60,
+      "digits": 1,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "a·b",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 1,
+      "label": "a∧b (coeficiente de e₁₂)",
+      "fmt": "fix2",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Área |a∧b|",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 3,
+      "label": "Ángulo de a a b",
+      "fmt": "fix1",
+      "unit": "°"
+    },
+    {
+      "slot": 4,
+      "label": "(a·b)² + |a∧b|²",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 5,
+      "label": "|a|²·|b|²",
+      "fmt": "fix2"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "B1",
+      "text": "Cambiar el orden cambia el signo de a∧b y no el de a·b.",
+      "test": "b1_cambiar_el_orden_cambia_el_signo_del_area"
+    },
+    {
+      "id": "B2",
+      "text": "Dos vectores paralelos no barren área.",
+      "test": "b2_vectores_paralelos_no_barren_area"
+    },
+    {
+      "id": "B3",
+      "text": "El área es base por altura.",
+      "test": "b3_el_area_es_base_por_altura"
+    },
+    {
+      "id": "B4",
+      "text": "(a·b)² + |a∧b|² = |a|²|b|².",
+      "test": "b4_identidad_de_lagrange"
+    }
+  ],
+  "tryThis": [
+    "Deja fijos los largos y gira b una vuelta entera.",
+    "Intercambia los ángulos de a y b."
+  ],
+  "card": "El producto exterior, dibujado: un área con sentido de giro.",
+  "cardClaim": "a∧b = −b∧a, y vale cero cuando son paralelos."
+}

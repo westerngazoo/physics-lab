@@ -1,6 +1,38 @@
 {
  "lessons": [
   {
+   "href": "lessons/atwood/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "La máquina de Atwood",
+   "card": "Dos masas colgando: la segunda ley dos veces.",
+   "claim": "a = (m₂ − m₁)g/(m₁ + m₂)."
+  },
+  {
+   "href": "lessons/bivector/index.html",
+   "topic": "geometric-algebra",
+   "wasm": true,
+   "title": "Dos vectores y su bivector",
+   "card": "El producto exterior, dibujado: un área con sentido de giro.",
+   "claim": "a∧b = −b∧a, y vale cero cuando son paralelos."
+  },
+  {
+   "href": "lessons/choque/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "Choques en una recta",
+   "card": "Momento y energía en un choque.",
+   "claim": "El momento se conserva siempre; la energía cinética, solo si e = 1."
+  },
+  {
+   "href": "lessons/cinematica/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "Movimiento con aceleración constante",
+   "card": "x(t) y v(t) de un movimiento uniformemente acelerado.",
+   "claim": "La pendiente de x es v; el área bajo v es el desplazamiento."
+  },
+  {
    "href": "lessons/curva/index.html",
    "topic": "mechanics",
    "wasm": true,
@@ -15,6 +47,22 @@
    "title": "La derivada como pendiente",
    "card": "De la secante a la tangente: la derivada como el límite de una pendiente, y cuánto le falta a la secante para llegar.",
    "claim": "El error de la secante dividido entre h converge a |f″(a)|/2."
+  },
+  {
+   "href": "lessons/orbitas/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "Lanzar un satélite",
+   "card": "Órbitas y velocidad de escape.",
+   "claim": "Con √2 veces la rapidez circular se escapa."
+  },
+  {
+   "href": "lessons/oscilador/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "Masa y resorte",
+   "card": "El oscilador armónico.",
+   "claim": "T = 2π √(m/k), sin importar la amplitud."
   },
   {
    "href": "lessons/plano-inclinado/index.html",
@@ -41,12 +89,36 @@
    "claim": "El punto medio falla como 1/n²; la izquierda y la derecha, como 1/n."
   },
   {
+   "href": "lessons/rizo/index.html",
+   "topic": "mechanics",
+   "wasm": true,
+   "title": "El rizo: energía y fuerza normal",
+   "card": "Conservación de la energía en una montaña rusa.",
+   "claim": "Para completar el rizo hace falta h ≥ 5R/2, sin importar la masa."
+  },
+  {
+   "href": "lessons/rotor/index.html",
+   "topic": "geometric-algebra",
+   "wasm": true,
+   "title": "Girar con un rotor",
+   "card": "Movimiento circular con rotores.",
+   "claim": "Tras una vuelta R = −1, y el vector ya regresó."
+  },
+  {
    "href": "lessons/three-mechanics/index.html",
    "topic": "mechanics",
    "wasm": true,
    "title": "One Fall, Three Mechanics",
    "card": "The bouncing ball through Newton, Lagrange, and Hamilton — force arrow, action parabola, phase portrait — with gravity as a slider, all three views moving together.",
    "claim": "F = ma, δS = 0, and dH/dt = 0 are one motion in three notations; each bounce costs exactly e² of H."
+  },
+  {
+   "href": "lessons/torque/index.html",
+   "topic": "geometric-algebra",
+   "wasm": true,
+   "title": "El torque es un bivector",
+   "card": "Palancas con álgebra geométrica.",
+   "claim": "Solo la parte de F perpendicular a r hace girar."
   },
   {
    "href": "lessons/two-mirrors/index.html",

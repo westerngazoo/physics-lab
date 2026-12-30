@@ -1,0 +1,189 @@
+{
+  "slug": "rizo",
+  "title": "El rizo: energía y fuerza normal",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Energía y trabajo",
+  "lede": "Una bola sin fricción baja desde una altura y entra en un rizo. ¿Desde qué altura mínima logra dar la vuelta?",
+  "labels": [
+    "h",
+    "K",
+    "U",
+    "E"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -8,
+        "x1": 4,
+        "y0": -0.5,
+        "y1": 10.5
+      },
+      "viewBox": {
+        "w": 960,
+        "h": 880
+      },
+      "title": "La pista",
+      "law": "½mv² + mgy = mgh"
+    },
+    {
+      "world": {
+        "x0": -0.1,
+        "x1": 4.1,
+        "y0": -0.25,
+        "y1": 1.15
+      },
+      "viewBox": {
+        "w": 600,
+        "h": 200
+      },
+      "title": "La energía en el punto",
+      "law": "K + U = E",
+      "uniform": false
+    }
+  ],
+  "params": {
+    "h": {
+      "label": "Altura de salida h",
+      "min": 0,
+      "max": 10,
+      "step": 0.1,
+      "value": 4,
+      "digits": 1,
+      "unit": "m"
+    },
+    "r": {
+      "label": "Radio del rizo R",
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1,
+      "unit": "m"
+    },
+    "m": {
+      "label": "Masa de la bola",
+      "min": 0.1,
+      "max": 5,
+      "step": 0.1,
+      "value": 1,
+      "digits": 1,
+      "unit": "kg"
+    },
+    "pos": {
+      "label": "Posición en el rizo",
+      "min": 0,
+      "max": 360,
+      "step": 1,
+      "value": 0,
+      "digits": 0,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Altura mínima para completar",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 1,
+      "label": "Rapidez en el punto",
+      "fmt": "fix2",
+      "unit": "m/s"
+    },
+    {
+      "slot": 2,
+      "label": "Energía cinética",
+      "fmt": "fix1",
+      "unit": "J",
+      "hero": true
+    },
+    {
+      "slot": 3,
+      "label": "Energía potencial",
+      "fmt": "fix1",
+      "unit": "J",
+      "hero": true
+    },
+    {
+      "slot": 4,
+      "label": "Energía total",
+      "fmt": "fix1",
+      "unit": "J"
+    },
+    {
+      "slot": 5,
+      "label": "Normal / peso en la cima",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 6,
+      "label": "¿Completa el rizo?",
+      "fmt": "bool"
+    },
+    {
+      "slot": 7,
+      "label": "Llega hasta",
+      "fmt": "fix1",
+      "unit": "°"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "E1",
+      "text": "Con h = 5R/2 la normal en la cima es exactamente cero.",
+      "test": "e1_a_cinco_medios_de_radio_la_cima_queda_justo_sin_normal"
+    },
+    {
+      "id": "E2",
+      "text": "Entre R y 5R/2 la bola se despega donde la normal se anula.",
+      "test": "e2_entre_r_y_cinco_medios_se_despega_donde_la_normal_muere"
+    },
+    {
+      "id": "E3",
+      "text": "Por debajo de R sube hasta su altura de partida y regresa.",
+      "test": "e3_abajo_de_r_se_detiene_a_su_altura_de_partida"
+    }
+  ],
+  "tryThis": [
+    "Barre la posición y mira K y U intercambiarse.",
+    "Cambia la masa: ¿se mueve la altura mínima?"
+  ],
+  "card": "Conservación de la energía en una montaña rusa.",
+  "cardClaim": "Para completar el rizo hace falta h ≥ 5R/2, sin importar la masa.",
+  "sweep": {
+    "param": "pos",
+    "rate": 90,
+    "label": "Recorrer el rizo"
+  }
+}
