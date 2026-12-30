@@ -10,10 +10,10 @@
   "views": [
     {
       "world": {
-        "x0": -6,
-        "x1": 6,
-        "y0": -6,
-        "y1": 6
+        "x0": -4.5,
+        "x1": 4.5,
+        "y0": -4.5,
+        "y1": 4.5
       },
       "viewBox": {
         "w": 900,
@@ -33,7 +33,7 @@
       "digits": 1
     },
     "k": {
-      "label": "Rapidez en veces la circular",
+      "label": "Rapidez en veces la circular k",
       "min": 0.3,
       "max": 1.6,
       "step": 0.005,

@@ -38,7 +38,7 @@ fn draw(p: &[f64], out: &mut Prims, read: &mut Readouts) {
     for i in 0..=360 {
         let t = TAU * f64::from(i) / 360.0;
         let q = radio(r0, k, t)
-            .filter(|r| *r <= 5.8)
+            .filter(|r| *r <= 4.3)
             .map(|r| (r * t.cos(), r * t.sin()));
         if let (Some(u), Some(v)) = (previo, q) {
             out.segment(u.0, u.1, v.0, v.1, 1);
@@ -46,7 +46,7 @@ fn draw(p: &[f64], out: &mut Prims, read: &mut Readouts) {
         previo = q;
     }
     out.arrow(r0, 0.0, r0, 0.9 * k / r0.sqrt(), 2);
-    let aqui = radio(r0, k, phi).filter(|r| *r <= 5.8);
+    let aqui = radio(r0, k, phi).filter(|r| *r <= 4.3);
     if let Some(r) = aqui {
         out.segment(0.0, 0.0, r * phi.cos(), r * phi.sin(), 2);
         out.point(r * phi.cos(), r * phi.sin(), 1);

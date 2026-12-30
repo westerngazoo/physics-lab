@@ -23,14 +23,15 @@ fn draw(p: &[f64], out: &mut Prims, read: &mut Readouts) {
     out.curve(0.0, std::f64::consts::PI, 24, 0, |u| (0.9 * u.cos(), 4.6 + 0.9 * u.sin()));
     out.segment(-0.9, 4.6, -0.9, y1, 0);
     out.segment(0.9, 4.6, 0.9, y2, 0);
-    let fuerza = 0.9 / (10.0 * 24.79);
+    // una sola escala para las cuatro flechas: el mayor peso mide 1,4 m
+    let fuerza = 1.4 / (m1.max(m2) * g);
     for (x, y, m, et) in [(-0.9, y1, m1, 0), (0.9, y2, m2, 1)] {
         let l = 0.18 + 0.03 * m;
         out.polyline(
             [(x - l, y), (x + l, y), (x + l, y - 2.0 * l), (x - l, y - 2.0 * l), (x - l, y)],
             1,
         );
-        out.label(x, y - l, et, 1);
+        out.label(x + x.signum() * (l + 0.4), y - l, et, 1);
         let c = y - l;
         out.arrow(x, c, x, c - m * g * fuerza, 3); // peso
         out.arrow(x, y, x, y + tension * fuerza, 2); // tensión

@@ -55,7 +55,7 @@
       "unit": "N"
     },
     "tf": {
-      "label": "Ángulo de F",
+      "label": "Ángulo de F, θ",
       "min": -180,
       "max": 180,
       "step": 0.1,
