@@ -11,13 +11,13 @@ use std::f64::consts::TAU;
 /// Radio a `phi` radianes del lanzamiento; None donde la curva no existe.
 pub fn radio(r0: f64, k: f64, phi: f64) -> Option<f64> {
     let d = 1.0 + (k * k - 1.0) * phi.cos();
-    (d > 1e-9).then(|| r0 * k * k / d)
+    (d > 1e-9).then_some(r0 * k * k / d)
 }
 
 /// Semieje mayor; None si no está ligada (`k ≥ √2`).
 pub fn semieje(r0: f64, k: f64) -> Option<f64> {
     let d = 2.0 - k * k;
-    (d > 1e-9).then(|| r0 / d)
+    (d > 1e-9).then_some(r0 / d)
 }
 
 /// Params: r0, k, φ (radianes).
