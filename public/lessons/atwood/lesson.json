@@ -1,0 +1,161 @@
+{
+  "slug": "atwood",
+  "title": "La máquina de Atwood",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Leyes de Newton",
+  "lede": "Dos masas, una cuerda y una polea ideal. Antes de soltar: ¿hacia dónde se mueve, con qué aceleración, y cuánto tira la cuerda?",
+  "labels": [
+    "m₁",
+    "m₂"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -3,
+        "x1": 3,
+        "y0": -1,
+        "y1": 6
+      },
+      "viewBox": {
+        "w": 600,
+        "h": 700
+      },
+      "title": "La polea",
+      "law": "m₂g − T = m₂a · T − m₁g = m₁a"
+    }
+  ],
+  "params": {
+    "m1": {
+      "label": "Masa m₁",
+      "min": 0.5,
+      "max": 10,
+      "step": 0.01,
+      "value": 2,
+      "digits": 2,
+      "unit": "kg"
+    },
+    "m2": {
+      "label": "Masa m₂",
+      "min": 0.5,
+      "max": 10,
+      "step": 0.01,
+      "value": 3,
+      "digits": 2,
+      "unit": "kg"
+    },
+    "g": {
+      "label": "Gravedad g",
+      "min": 1.62,
+      "max": 24.79,
+      "step": 0.01,
+      "value": 9.81,
+      "digits": 2,
+      "unit": "m/s²"
+    },
+    "t": {
+      "label": "Tiempo",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "value": 0,
+      "digits": 2,
+      "unit": "s"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Aceleración (baja m₂ si es positiva)",
+      "fmt": "fix2",
+      "unit": "m/s²",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "Tensión T",
+      "fmt": "fix2",
+      "unit": "N",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Peso m₁g",
+      "fmt": "fix2",
+      "unit": "N"
+    },
+    {
+      "slot": 3,
+      "label": "Peso m₂g",
+      "fmt": "fix2",
+      "unit": "N"
+    },
+    {
+      "slot": 4,
+      "label": "Fuerza que mueve (m₂−m₁)g",
+      "fmt": "fix2",
+      "unit": "N"
+    },
+    {
+      "slot": 5,
+      "label": "Masa que se mueve",
+      "fmt": "fix2",
+      "unit": "kg"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "A1",
+      "text": "Masas iguales no aceleran.",
+      "test": "a1_masas_iguales_no_aceleran"
+    },
+    {
+      "id": "A2",
+      "text": "Cada masa cumple F = ma.",
+      "test": "a2_las_dos_ecuaciones_de_newton_se_cumplen"
+    },
+    {
+      "id": "A3",
+      "text": "La tensión queda entre los dos pesos.",
+      "test": "a3_la_tension_queda_entre_los_dos_pesos"
+    }
+  ],
+  "tryThis": [
+    "Suma 1 kg a las dos masas: ¿la aceleración se mantiene?",
+    "Lleva la polea a la Luna (g = 1,62)."
+  ],
+  "card": "Dos masas colgando: la segunda ley dos veces.",
+  "cardClaim": "a = (m₂ − m₁)g/(m₁ + m₂).",
+  "sweep": {
+    "param": "t",
+    "rate": 0.6,
+    "label": "Soltar"
+  }
+}

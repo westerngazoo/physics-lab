@@ -1,0 +1,185 @@
+{
+  "slug": "oscilador",
+  "title": "Masa y resorte",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Oscilaciones",
+  "lede": "Se estira el resorte y se suelta. ¿De qué depende cuánto tarda en ir y volver?",
+  "labels": [
+    "equilibrio",
+    "m",
+    "t",
+    "T"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -4,
+        "x1": 3.5,
+        "y0": -0.75,
+        "y1": 1.25
+      },
+      "viewBox": {
+        "w": 750,
+        "h": 200
+      },
+      "title": "El resorte",
+      "law": "F = −kx"
+    },
+    {
+      "world": {
+        "x0": -0.4,
+        "x1": 8.2,
+        "y0": -2.4,
+        "y1": 2.4
+      },
+      "viewBox": {
+        "w": 1000,
+        "h": 450
+      },
+      "title": "Posición en el tiempo",
+      "law": "x = A cos ωt",
+      "uniform": false
+    }
+  ],
+  "params": {
+    "m": {
+      "label": "Masa",
+      "min": 0.2,
+      "max": 5,
+      "step": 0.1,
+      "value": 1,
+      "digits": 1,
+      "unit": "kg"
+    },
+    "k": {
+      "label": "Constante del resorte k",
+      "min": 2,
+      "max": 60,
+      "step": 0.1,
+      "value": 16,
+      "digits": 1,
+      "unit": "N/m"
+    },
+    "amp": {
+      "label": "Amplitud A",
+      "min": 0.2,
+      "max": 2,
+      "step": 0.1,
+      "value": 1,
+      "digits": 1,
+      "unit": "m"
+    },
+    "t": {
+      "label": "Tiempo t",
+      "min": 0,
+      "max": 8,
+      "step": 0.01,
+      "value": 0,
+      "digits": 2,
+      "unit": "s"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Periodo T",
+      "fmt": "fix3",
+      "unit": "s",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "Frecuencia angular ω",
+      "fmt": "fix2",
+      "unit": "rad/s"
+    },
+    {
+      "slot": 2,
+      "label": "Posición x",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 3,
+      "label": "Velocidad v",
+      "fmt": "fix2",
+      "unit": "m/s"
+    },
+    {
+      "slot": 4,
+      "label": "Energía cinética",
+      "fmt": "fix2",
+      "unit": "J"
+    },
+    {
+      "slot": 5,
+      "label": "Energía del resorte",
+      "fmt": "fix2",
+      "unit": "J"
+    },
+    {
+      "slot": 6,
+      "label": "Energía total",
+      "fmt": "fix2",
+      "unit": "J",
+      "hero": true
+    },
+    {
+      "slot": 7,
+      "label": "Rapidez máxima",
+      "fmt": "fix2",
+      "unit": "m/s"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "O1",
+      "text": "La energía total no cambia.",
+      "test": "o1_la_energia_total_no_cambia"
+    },
+    {
+      "id": "O2",
+      "text": "El periodo crece con la raíz de la masa y no depende de A.",
+      "test": "o2_el_periodo_no_depende_de_la_amplitud_y_crece_con_raiz_de_la_masa"
+    }
+  ],
+  "tryThis": [
+    "Dobla la amplitud y mide el periodo otra vez.",
+    "Cuadruplica la masa."
+  ],
+  "card": "El oscilador armónico.",
+  "cardClaim": "T = 2π √(m/k), sin importar la amplitud.",
+  "sweep": {
+    "param": "t",
+    "rate": 1.0,
+    "label": "Soltar"
+  }
+}

@@ -39,6 +39,35 @@ dependencies = [
 ]
 
 [[package]]
+name = "lesson-atwood"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-bivector"
+version = "0.1.0"
+dependencies = [
+ "garust",
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-choque"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-cinematica"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
 name = "lesson-convex-lens"
 version = "0.1.0"
 dependencies = [
@@ -55,6 +84,20 @@ dependencies = [
 
 [[package]]
 name = "lesson-derivada"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-orbitas"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-oscilador"
 version = "0.1.0"
 dependencies = [
  "lessons-common",
@@ -82,9 +125,32 @@ dependencies = [
 ]
 
 [[package]]
+name = "lesson-rizo"
+version = "0.1.0"
+dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-rotor"
+version = "0.1.0"
+dependencies = [
+ "garust",
+ "lessons-common",
+]
+
+[[package]]
 name = "lesson-three-mechanics"
 version = "0.1.0"
 dependencies = [
+ "lessons-common",
+]
+
+[[package]]
+name = "lesson-torque"
+version = "0.1.0"
+dependencies = [
+ "garust",
  "lessons-common",
 ]
 

@@ -1,0 +1,159 @@
+{
+  "slug": "orbitas",
+  "title": "Lanzar un satélite",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Gravitación",
+  "lede": "Un cuerpo central y un satélite lanzado de lado. Con poca rapidez cae, con la justa gira en círculo, con de más se va. Unidades con GM = 1.",
+  "labels": [
+    "centro"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -4.5,
+        "x1": 4.5,
+        "y0": -4.5,
+        "y1": 4.5
+      },
+      "viewBox": {
+        "w": 900,
+        "h": 900
+      },
+      "title": "La trayectoria",
+      "law": "r = p/(1 + s·cos φ)"
+    }
+  ],
+  "params": {
+    "r0": {
+      "label": "Distancia de lanzamiento r₀",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "value": 1,
+      "digits": 1
+    },
+    "k": {
+      "label": "Rapidez en veces la circular k",
+      "min": 0.3,
+      "max": 1.6,
+      "step": 0.005,
+      "value": 1,
+      "digits": 3
+    },
+    "phi": {
+      "label": "Posición φ",
+      "min": 0,
+      "max": 360,
+      "step": 1,
+      "value": 0,
+      "digits": 0,
+      "scale": 0.017453292519943295,
+      "unit": "°"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Excentricidad",
+      "fmt": "fix3",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "Periodo T",
+      "fmt": "fix3",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Semieje mayor a",
+      "fmt": "fix3"
+    },
+    {
+      "slot": 3,
+      "label": "Distancia más lejana",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 4,
+      "label": "Distancia más cercana",
+      "fmt": "fix2"
+    },
+    {
+      "slot": 5,
+      "label": "Rapidez en el punto",
+      "fmt": "fix3"
+    },
+    {
+      "slot": 6,
+      "label": "¿Regresa?",
+      "fmt": "bool"
+    },
+    {
+      "slot": 7,
+      "label": "Distancia en el punto",
+      "fmt": "fix2"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "G1",
+      "text": "Con la rapidez circular la órbita es un círculo.",
+      "test": "g1_con_la_rapidez_circular_es_un_circulo"
+    },
+    {
+      "id": "G2",
+      "text": "Con √2 veces la circular ya no regresa.",
+      "test": "g2_con_raiz_de_dos_escapa"
+    },
+    {
+      "id": "G3",
+      "text": "Con √1,5 veces la circular llega a 3 r₀.",
+      "test": "g3_el_apoapsis_de_k_raiz_de_tres_medios_es_tres_r0"
+    },
+    {
+      "id": "G4",
+      "text": "T² es proporcional a a³.",
+      "test": "g4_tercera_ley_de_kepler"
+    }
+  ],
+  "tryThis": [
+    "Sube la rapidez de 1 a 1,414 sin soltar el control.",
+    "Mide el periodo con r₀ = 1 y r₀ = 2."
+  ],
+  "card": "Órbitas y velocidad de escape.",
+  "cardClaim": "Con √2 veces la rapidez circular se escapa.",
+  "sweep": {
+    "param": "phi",
+    "rate": 60,
+    "label": "Recorrer la órbita"
+  }
+}

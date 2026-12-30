@@ -1,0 +1,194 @@
+{
+  "slug": "cinematica",
+  "title": "Movimiento con aceleración constante",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Cinemática en una recta",
+  "lede": "Un carrito con posición inicial, velocidad inicial y aceleración. La pista, la gráfica de x y la de v se mueven juntas.",
+  "labels": [
+    "0",
+    "x",
+    "v",
+    "t"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -1.45,
+        "x1": 1.45,
+        "y0": -0.25,
+        "y1": 0.35
+      },
+      "viewBox": {
+        "w": 1000,
+        "h": 220
+      },
+      "title": "La pista",
+      "law": "x(t) = x₀ + v₀t + ½at²",
+      "uniform": false
+    },
+    {
+      "world": {
+        "x0": -0.3,
+        "x1": 6.2,
+        "y0": -1.2,
+        "y1": 1.2
+      },
+      "viewBox": {
+        "w": 1000,
+        "h": 370
+      },
+      "title": "Posición x(t)",
+      "law": "la pendiente es v",
+      "uniform": false
+    },
+    {
+      "world": {
+        "x0": -0.3,
+        "x1": 6.2,
+        "y0": -1.2,
+        "y1": 1.2
+      },
+      "viewBox": {
+        "w": 1000,
+        "h": 370
+      },
+      "title": "Velocidad v(t)",
+      "law": "el área bajo v es el desplazamiento",
+      "uniform": false
+    }
+  ],
+  "params": {
+    "x0": {
+      "label": "Posición inicial x₀",
+      "min": -10,
+      "max": 10,
+      "step": 0.5,
+      "value": 0,
+      "digits": 1,
+      "unit": "m"
+    },
+    "v0": {
+      "label": "Velocidad inicial v₀",
+      "min": -8,
+      "max": 8,
+      "step": 0.5,
+      "value": 4,
+      "digits": 1,
+      "unit": "m/s"
+    },
+    "a": {
+      "label": "Aceleración a",
+      "min": -3,
+      "max": 3,
+      "step": 0.1,
+      "value": -2,
+      "digits": 1,
+      "unit": "m/s²"
+    },
+    "t": {
+      "label": "Tiempo t",
+      "min": 0,
+      "max": 6,
+      "step": 0.05,
+      "value": 1,
+      "digits": 2,
+      "unit": "s"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Posición x(t)",
+      "fmt": "fix2",
+      "unit": "m",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "Velocidad v(t)",
+      "fmt": "fix2",
+      "unit": "m/s",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Desplazamiento",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 3,
+      "label": "Velocidad media",
+      "fmt": "fix2",
+      "unit": "m/s"
+    },
+    {
+      "slot": 4,
+      "label": "Camino recorrido",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 5,
+      "label": "Vuelve a x₀ en",
+      "fmt": "fix2",
+      "unit": "s"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "K1",
+      "text": "La velocidad es la pendiente de x(t).",
+      "test": "k1_la_velocidad_es_la_pendiente_de_x"
+    },
+    {
+      "id": "K2",
+      "text": "La velocidad media es el promedio de las dos velocidades.",
+      "test": "k2_la_velocidad_media_es_el_promedio_de_los_extremos"
+    },
+    {
+      "id": "K3",
+      "text": "Con v₀ = 4 y a = −2 vuelve a los 4 s habiendo recorrido 8 m.",
+      "test": "k3_con_v0_4_y_a_menos_2_vuelve_a_los_4_segundos"
+    }
+  ],
+  "tryThis": [
+    "Pon v₀ positiva y a negativa y detén el tiempo donde el carrito da la vuelta.",
+    "Busca un movimiento con desplazamiento cero y camino grande."
+  ],
+  "card": "x(t) y v(t) de un movimiento uniformemente acelerado.",
+  "cardClaim": "La pendiente de x es v; el área bajo v es el desplazamiento.",
+  "sweep": {
+    "param": "t",
+    "rate": 1.0,
+    "label": "Correr el tiempo"
+  }
+}

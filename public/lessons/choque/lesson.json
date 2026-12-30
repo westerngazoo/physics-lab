@@ -1,0 +1,189 @@
+{
+  "slug": "choque",
+  "title": "Choques en una recta",
+  "topic": "mechanics",
+  "eyebrow": "Goosethropic Physics · Momento e impulso",
+  "lede": "Dos carritos chocan. La restitución e va de 0 (quedan pegados) a 1 (rebote perfecto). Algo se conserva siempre; algo no.",
+  "labels": [
+    "1",
+    "2"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -8,
+        "x1": 8,
+        "y0": -0.5,
+        "y1": 2.5
+      },
+      "viewBox": {
+        "w": 1280,
+        "h": 240
+      },
+      "title": "La pista",
+      "law": "m₁v₁ + m₂v₂ se conserva"
+    }
+  ],
+  "params": {
+    "m1": {
+      "label": "Masa m₁",
+      "min": 0.5,
+      "max": 10,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1,
+      "unit": "kg"
+    },
+    "u1": {
+      "label": "Velocidad inicial u₁",
+      "min": 0,
+      "max": 4,
+      "step": 0.1,
+      "value": 3,
+      "digits": 1,
+      "unit": "m/s"
+    },
+    "m2": {
+      "label": "Masa m₂",
+      "min": 0.5,
+      "max": 10,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1,
+      "unit": "kg"
+    },
+    "u2": {
+      "label": "Velocidad inicial u₂",
+      "min": -3,
+      "max": 3,
+      "step": 0.1,
+      "value": 0,
+      "digits": 1,
+      "unit": "m/s"
+    },
+    "e": {
+      "label": "Restitución e",
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "value": 0.5,
+      "digits": 2
+    },
+    "t": {
+      "label": "Tiempo (choque en 0)",
+      "min": -1,
+      "max": 0.6,
+      "step": 0.01,
+      "value": -0.6,
+      "digits": 2,
+      "unit": "s"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "v₁ después",
+      "fmt": "fix2",
+      "unit": "m/s",
+      "hero": true
+    },
+    {
+      "slot": 1,
+      "label": "v₂ después",
+      "fmt": "fix2",
+      "unit": "m/s",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Momento total",
+      "fmt": "fix2",
+      "unit": "kg·m/s"
+    },
+    {
+      "slot": 3,
+      "label": "Energía cinética antes",
+      "fmt": "fix2",
+      "unit": "J"
+    },
+    {
+      "slot": 4,
+      "label": "Energía cinética después",
+      "fmt": "fix2",
+      "unit": "J"
+    },
+    {
+      "slot": 5,
+      "label": "Energía perdida",
+      "fmt": "fix1",
+      "unit": "%"
+    },
+    {
+      "slot": 6,
+      "label": "Velocidad del centro de masa",
+      "fmt": "fix2",
+      "unit": "m/s"
+    },
+    {
+      "slot": 7,
+      "label": "¿Chocan?",
+      "fmt": "bool"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "P1",
+      "text": "El momento total se conserva con cualquier e.",
+      "test": "p1_el_momento_se_conserva_con_cualquier_e"
+    },
+    {
+      "id": "P2",
+      "text": "Elástico y masas iguales: intercambian velocidades.",
+      "test": "p2_elastico_conserva_la_energia_y_con_masas_iguales_intercambia"
+    },
+    {
+      "id": "P3",
+      "text": "Si no se acercan, no hay choque.",
+      "test": "p3_si_no_se_acercan_no_hay_choque"
+    }
+  ],
+  "tryThis": [
+    "Pon e = 0 y masas muy distintas.",
+    "Haz que el carrito 1 quede quieto después."
+  ],
+  "card": "Momento y energía en un choque.",
+  "cardClaim": "El momento se conserva siempre; la energía cinética, solo si e = 1.",
+  "sweep": {
+    "param": "t",
+    "rate": 0.5,
+    "label": "Correr el tiempo"
+  }
+}

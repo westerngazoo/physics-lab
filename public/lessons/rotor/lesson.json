@@ -1,0 +1,166 @@
+{
+  "slug": "rotor",
+  "title": "Girar con un rotor",
+  "topic": "geometric-algebra",
+  "eyebrow": "Goosethropic Physics · Rotación",
+  "lede": "Un punto en giro uniforme, escrito como r(t) = R r₀ R~. Mira a la vez el vector y el rotor que lo mueve.",
+  "labels": [
+    "r",
+    "1",
+    "e₁₂"
+  ],
+  "views": [
+    {
+      "world": {
+        "x0": -3.6,
+        "x1": 3.6,
+        "y0": -3.6,
+        "y1": 3.6
+      },
+      "viewBox": {
+        "w": 720,
+        "h": 720
+      },
+      "title": "El punto que gira",
+      "law": "R = cos(θ/2) − e₁₂ sen(θ/2)"
+    },
+    {
+      "world": {
+        "x0": -1.3,
+        "x1": 1.3,
+        "y0": -1.3,
+        "y1": 1.3
+      },
+      "viewBox": {
+        "w": 400,
+        "h": 400
+      },
+      "title": "El rotor",
+      "law": "va a la mitad del ángulo"
+    }
+  ],
+  "params": {
+    "r": {
+      "label": "Radio",
+      "min": 0.5,
+      "max": 2.5,
+      "step": 0.1,
+      "value": 2,
+      "digits": 1,
+      "unit": "m"
+    },
+    "omega": {
+      "label": "Velocidad angular ω",
+      "min": -4,
+      "max": 4,
+      "step": 0.1,
+      "value": 1,
+      "digits": 1,
+      "unit": "rad/s"
+    },
+    "t": {
+      "label": "Tiempo t",
+      "min": 0,
+      "max": 6.3,
+      "step": 0.01,
+      "value": 1,
+      "digits": 2,
+      "unit": "s"
+    }
+  },
+  "readouts": [
+    {
+      "slot": 0,
+      "label": "Ángulo girado θ",
+      "fmt": "fix1",
+      "unit": "°"
+    },
+    {
+      "slot": 1,
+      "label": "Rotor: parte escalar",
+      "fmt": "fix3",
+      "hero": true
+    },
+    {
+      "slot": 2,
+      "label": "Rotor: parte e₁₂",
+      "fmt": "fix3",
+      "hero": true
+    },
+    {
+      "slot": 3,
+      "label": "Rapidez ωr",
+      "fmt": "fix2",
+      "unit": "m/s"
+    },
+    {
+      "slot": 4,
+      "label": "Aceleración centrípeta ω²r",
+      "fmt": "fix2",
+      "unit": "m/s²"
+    },
+    {
+      "slot": 5,
+      "label": "x",
+      "fmt": "fix2",
+      "unit": "m"
+    },
+    {
+      "slot": 6,
+      "label": "y",
+      "fmt": "fix2",
+      "unit": "m"
+    }
+  ],
+  "styles": [
+    {
+      "var": "--ash",
+      "width": 1.5,
+      "size": 22
+    },
+    {
+      "var": "--steel",
+      "width": 4,
+      "size": 24
+    },
+    {
+      "var": "--gold",
+      "width": 3.5,
+      "size": 24
+    },
+    {
+      "var": "--red-hot",
+      "width": 2,
+      "size": 22
+    },
+    {
+      "var": "--bone",
+      "width": 2,
+      "size": 22,
+      "dash": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "R1",
+      "text": "El rotor gira el vector el ángulo entero θ.",
+      "test": "r1_el_rotor_gira_el_vector_el_angulo_entero"
+    },
+    {
+      "id": "R2",
+      "text": "Una vuelta deja el rotor en −1 y el vector en su sitio.",
+      "test": "r2_una_vuelta_deja_el_rotor_en_menos_uno_y_el_vector_en_su_sitio"
+    }
+  ],
+  "tryThis": [
+    "Da una vuelta completa y mira dónde quedó el rotor.",
+    "Dobla ω: ¿qué le pasa a la aceleración?"
+  ],
+  "card": "Movimiento circular con rotores.",
+  "cardClaim": "Tras una vuelta R = −1, y el vector ya regresó.",
+  "sweep": {
+    "param": "t",
+    "rate": 1.0,
+    "label": "Girar"
+  }
+}
